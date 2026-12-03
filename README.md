@@ -163,3 +163,5 @@ Read the FAQ
 Use our support systems
 - If you have questions not handled by this document or the FAQ, you can reach us via [7x : se7enx.com](https://se7enx.com).
 - If you find a bug or defect, please report it to the [Exponential Layouts API: Issue Tracker](https://github.com/se7enxweb/explayouts_api/issues).
+
+**Official status:** Officially Supported for Exponential 6.
